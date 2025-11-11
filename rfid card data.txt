@@ -1,0 +1,2 @@
+BIG :- B3 B2 CF C9
+Small :- 0E64711
